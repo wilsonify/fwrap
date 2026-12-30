@@ -17,7 +17,7 @@ setup(name="fwrap",
       description="Tool to wrap Fortran 77/90/95 code in C, Cython & Python.",
       author="Kurt W. Smith & contributors",
       author_email="kwmsmith@gmail.com",
-      url="http://fwrap.sourceforge.net/",
+      url="https://fwrap.sourceforge.net/",
       packages=[
           "fwrap",
           "fwrap.fparser"
