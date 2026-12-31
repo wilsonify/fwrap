@@ -31,7 +31,7 @@ jobs:
           python-version: "3.13"
 
       - name: Install Sphinx
-        run: python -m pip install --only-binary :all: --upgrade pip sphinx==9.2.0
+        run: "python -m pip install --only-binary :all: --upgrade pip sphinx==9.2.0"
 
       - name: Build docs
         run: make all
