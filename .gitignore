@@ -3,3 +3,8 @@ BUILD/*
 fwrap/fparser
 fwrap.log
 fwrap/waf
+doc/sphinxdocs/build/
+dist/
+build/
+*.egg-info/
+.pytest_cache/
